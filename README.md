@@ -1,6 +1,8 @@
 # README 
 Módulo II. Modelos Estadisticos
 
+Diana Polet Conde Muñoz
+
 Descripción
 
 Este repositorio contiene la documentación, ejercicios y actividades desarrolladas durante el Módulo II del Diplomado en Técnicas Estadísticas.
