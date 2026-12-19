@@ -1,5 +1,6 @@
 # README 
 Módulo II. Modelos Estadisticos
+Diana Polet Conde Muñoz
 
 Descripción
 
